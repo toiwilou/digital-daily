@@ -255,13 +255,21 @@
             <!-- ******* Products ******* -->
 
             <section id="products-app" class="none">
-                <div class="products-container">
+                <div class="products-container" style="display: flex; gap: 50px;">
                     <div class="product-item erp-transport-cls hover bg-white shadow-sm" data-link="erp-transport">
                         <h1>ERP-TRANSPORT</h1>
                         <p>
                             Application de gestion de tournées pour un transporteur.
                         </p>
                     </div>
+                    <a href="https://admin-tranzit.digital-daily.fr" style="text-decoration: none;">
+                        <div class="product-item admin-tranzit-cls hover bg-white shadow-sm" data-link="admin-tranzit">
+                            <h1>ADMIN-TRANZIT</h1>
+                            <p>
+                                Administration de l'application mobile TranZit.
+                            </p>
+                        </div>
+                    </a>
                 </div>
             </section>
 
@@ -523,7 +531,7 @@
                                 <span style="text-decoration: underline;">Réalisation :</span><br>
                             </p>
                             <ul class="sz-22">
-                                <li>Rcueil du besoin auprès des équipes d’exploitation, rédaction du cahier des charges et
+                                <li>Recueil du besoin auprès des équipes d’exploitation, rédaction du cahier des charges et
                                     des spécifications fonctionnelles</li>
                                 <li>Développement de l’application web en Symfony et Angular, utilisée quotidiennement
                                     par une dizaine de planificateurs pour organiser environ 200 tournées par semaine</li>
